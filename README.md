@@ -18,7 +18,7 @@ LibrarySystemClassic/
 
 ## 环境要求
 
-- JDK 8 或更高
+- JDK 11 或更高（Client 的"智能推荐"用到 `java.net.http.HttpClient`，需要 JDK 11+）
 - MySQL（`library_system` 库 + `booklist` 表：`id, name, author, price`）
 
 ## 运行步骤
