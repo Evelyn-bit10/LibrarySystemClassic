@@ -14,10 +14,6 @@ public class Protocol {
 		return "delbyauthor:" + author + "\n";
 	}
 
-	public String getDelByPriceMsg(float lowbound, float upbound) {
-		return "delbyprice:" + lowbound + "," + upbound + "\n";
-	}
-
 	public String getFndByBooknameMsg(String bookname) {
 		return "fndbybookname:" + bookname + "\n";
 	}
