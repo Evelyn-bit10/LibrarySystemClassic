@@ -1,0 +1,17 @@
+# ===== Java 编译产物 =====
+bin/
+*.class
+
+# ===== Eclipse 工作区文件(个人配置,可保留也可忽略) =====
+# .classpath
+# .project
+# .settings/
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== 系统 =====
+.DS_Store
+Thumbs.db
